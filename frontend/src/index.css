@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #f0fdf4;
+  --color-primary-100: #dcfce7;
+  --color-primary-500: #16a34a;
+  --color-primary-600: #15803d;
+  --color-primary-700: #166534;
+
+  --color-municipal-green: #2d7a3a;
+  --color-municipal-yellow: #f5c518;
+  --color-municipal-white: #ffffff;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui;
+}
+
+body {
+  font-family: var(--font-sans);
+  margin: 0;
+}
